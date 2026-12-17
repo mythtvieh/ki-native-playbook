@@ -1,5 +1,10 @@
 # Lern-Log
 
+## Inhalt
+
+- [Ausgangslage](#ausgangslage)
+- [Woche 1](#woche-1)
+
 ## Ausgangslage
 
 Ich kenne CLAUDE.md und Plan Mode und bin in Git sicher. Skills nutze ich selten, Hooks, Headless-Modus und GitHub Actions sind für mich noch eine Blackbox.
