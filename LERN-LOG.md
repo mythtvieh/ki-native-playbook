@@ -14,6 +14,8 @@ Nach 16 Wochen will ich einen KI-nativen Prozess mit Quality Gates selbst aufset
 
 ### Gebaut
 
+- Dieses Repo mit Claude Code als Lern-Playbook eingerichtet: README, Lern-Log mit Vorlage für 16 Wochen, Platzhalter für das Playbook. Ablauf: erst Plan zeigen lassen, dann freigeben, dann Commit und Push.
+
 ### Taugt später für die Arbeit
 
 ### Offene Fragen
