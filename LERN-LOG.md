@@ -23,6 +23,9 @@ Nach 16 Wochen will ich einen KI-nativen Prozess mit Quality Gates selbst aufset
 
 ### Taugt später für die Arbeit
 
+- Issues direkt von Claude Code ins Github Issues backlog schreiben lassen
+- Issues an Claude Code zuweisen und eigentständig abarbeiten lassen (mit Review des Plans und des Ergebnisses)
+
 ### Offene Fragen
 
 ## Woche 2
