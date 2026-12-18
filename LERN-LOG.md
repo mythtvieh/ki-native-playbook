@@ -7,9 +7,9 @@
 
 ## Ausgangslage
 
-Ich kenne CLAUDE.md und Plan Mode und bin in Git sicher. Skills nutze ich selten, Hooks, Headless-Modus und GitHub Actions sind für mich noch eine Blackbox.
-Ich habe lange nicht selbst programmiert (Java/C++) und lasse private Projekte bauen, ohne in den Code zu schauen.
-Nach 16 Wochen will ich einen KI-nativen Prozess mit Quality Gates selbst aufsetzen, die Agenten für meinen Part anpassen und die Arbeitsweise als PO vertreten können.
+Ich bin Product Owner mit Hintergrund in Java und C++, arbeite sicher mit Git und baue private Projekte bereits mit Claude Code, inklusive CLAUDE.md und Plan Mode.
+Bisher steuere ich die Agenten vor allem über Prompts. Skills, Hooks, Headless-Läufe und CI mit GitHub Actions sind die Bausteine, die ich mir jetzt systematisch erarbeite.
+Mein Ziel nach 16 Wochen: einen KI-nativen Entwicklungsprozess mit Quality Gates selbst aufsetzen, die Agenten für meine Rolle anpassen und die Arbeitsweise als PO gegenüber Team und Management vertreten.
 
 > Hinweis: Auch unter "Taugt später für die Arbeit" nur allgemein formulieren, ohne Inhalte aus meiner Arbeit.
 
